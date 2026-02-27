@@ -1,0 +1,52 @@
+PRIVACY POLICY
+
+Last updated: February 27, 2026
+
+This Privacy Policy describes how we collect, use, and disclose your information when you use the game "Life: Life Simulator" (hereinafter referred to as the "Game" or "Application").
+
+By using the Game, you agree to the collection and use of information in accordance with this Privacy Policy.
+
+1. INFORMATION COLLECTION AND USE
+
+Our main rule: We respect your privacy.
+
+"Life: Life Simulator" is designed as an offline simulator. We (the developers) do NOT collect, store, or transfer any of your personal data, such as:
+* Your name, email address, or phone number.
+* Your contacts, photos, or files on the device.
+* Data about your precise location.
+
+All game statistics and progress are stored locally on your device and are not transferred to our servers.
+
+2. THIRD-PARTY DATA AND SERVICES
+
+While we do not independently collect data, the Application is built using Capacitor and third-party libraries and is distributed through the Google Play Store. These third parties may automatically collect certain technical information necessary for the functioning of the Application, crash analysis, or provision of store services.
+
+This information may include:
+* Your mobile device type.
+* A unique device identifier (e.g., Android ID).
+* Your device's IP address.
+* Your device's operating system.
+* The version of the Application you are using.
+
+We do not have access to this information in a personalized form. We can only see anonymous, aggregated statistics (e.g., number of downloads or number of crashes on specific phone models) provided by the Google Play Console.
+
+We recommend reviewing the privacy policy of Google Play Services:
+* https://policies.google.com/privacy
+
+3. CHILDREN'S PRIVACY
+
+This Application is not intended to collect personal data from persons under the age of 13 (or other age set by the laws of your country). Since we do not collect any personal data, we do not knowingly collect information from children.
+
+If you are a parent or guardian and you become aware that your child has provided us with personal data (through third-party services), please contact us, and we will take steps to remove this information.
+
+4. CHANGES TO THIS PRIVACY POLICY
+
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page (or in the Application's description in the store).
+
+You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted.
+
+5. CONTACT US
+
+If you have any questions about this Privacy Policy, you can contact us:
+
+* By email: nazarii.pyndus@gmail.com
